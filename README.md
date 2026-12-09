@@ -93,4 +93,4 @@ release/                     # Windows x64 发行包与校验清单
 
 ## 许可
 
-MIT License，详见 [LICENSE](LICENSE)。
+GNU AGPL-3.0 License，详见 [LICENSE](LICENSE)。
